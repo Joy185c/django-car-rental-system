@@ -6,3 +6,6 @@ db.sqlite3
 media/
 .env
 staticfiles/
+.neon
+node_modules/
+.env.local
